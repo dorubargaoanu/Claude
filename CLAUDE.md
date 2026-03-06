@@ -29,6 +29,21 @@ Rezervat exclusiv pentru sarcini de înaltă complexitate:
 
 > **Regulă:** Dacă Haiku poate face task-ul corect, nu folosi Sonnet. Dacă Sonnet poate face task-ul corect, nu folosi Opus.
 
+## Token Usage Tracking
+
+La finalul fiecărui răspuns, afișează un sumar de consum:
+
+```
+📊 Token usage — input: X | output: Y | total: Z
+💳 Plan remaining: ~N tokens (estimat)
+```
+
+- **Input tokens**: tokenii trimiși către model (prompt + context)
+- **Output tokens**: tokenii generați de model (răspunsul)
+- **Plan remaining**: estimare bazată pe limita planului curent minus totalul acumulat în sesiune
+
+Dacă nu ai acces direct la metadatele API, afișează valorile disponibile din răspunsul curent și menționează că estimarea planului este aproximativă.
+
 ---
 
 ## Repository Status
